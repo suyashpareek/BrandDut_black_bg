@@ -1,0 +1,18 @@
+/* Global styles - using Tailwind primarily */
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+body.dark {
+  background-color: #000000;
+}
+
+  color: #888;
+}
